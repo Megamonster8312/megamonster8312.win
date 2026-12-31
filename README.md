@@ -6,3 +6,6 @@ https://webblox.gamer.gd/
 
 -- UPDATE: 2026-12-27
 Thx for Megamonster8312 (i think it's mid jacob or an unknown)
+
+
+Jacob here, come talk to me on discord, a bit pathetic you can't talk to me directly. thanks.
